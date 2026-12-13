@@ -1,0 +1,1 @@
+Lege deine PDF-Dateien in diesem Ordner ab und trage die Pfade in data/downloads.json ein.

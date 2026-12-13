@@ -1,0 +1,16 @@
+[15012:8880:1206/193718.206:ERROR:components\os_crypt\async\browser\os_crypt_win.cc:63] Failed to encrypt: Das System kann die angegebene Datei nicht finden. (0x2)
+[15012:32628:1206/193718.242:ERROR:chrome\installer\util\google_update_settings_win.cc:270] Failed opening key Software\Google\Update\ClientStateMedium\{8A69D345-D564-463c-AFF1-A69D9E530F96} to set usagestats; result: 5
+[15012:21420:1206/193718.306:ERROR:components\password_manager\core\browser\password_store\login_database_async_helper.cc:100] Encryption is not available.
+[15012:12140:1206/193718.309:ERROR:components\password_manager\core\browser\password_store\login_database_async_helper.cc:100] Encryption is not available.
+
+DevTools listening on ws://127.0.0.1:9222/devtools/browser/3d8893e5-8114-464b-b3ff-ff65790e4bba
+[15012:8880:1206/193718.410:ERROR:content\browser\gpu\gpu_process_host.cc:1042] GPU process exited unexpectedly: exit_code=-1073741790
+[15012:21416:1206/193718.410:ERROR:components\viz\host\persistent_cache_sandboxed_file_factory.cc:153] Failed to open persistent cache files in directory "C:\Users\riedi\OneDrive\Desktop\parkinson-selbsthilfe-website\.pdf-work\chrome-profile\GPUPersistentCache\DawnGraphiteCache\23IMHJGI2WIIJ3PDLCHAHUJAGHTLTEBB", error: 0: Der Prozess kann nicht auf die Datei zugreifen, da sie von einem anderen Prozess verwendet wird. (0x20)
+[15012:8880:1206/193718.463:ERROR:content\browser\gpu\gpu_process_host.cc:1042] GPU process exited unexpectedly: exit_code=-1073741790
+[15012:8880:1206/193718.480:ERROR:content\browser\gpu\gpu_process_host.cc:1042] GPU process exited unexpectedly: exit_code=-1073741790
+[15012:21420:1206/193718.482:ERROR:components\viz\host\persistent_cache_sandboxed_file_factory.cc:153] Failed to open persistent cache files in directory "C:\Users\riedi\OneDrive\Desktop\parkinson-selbsthilfe-website\.pdf-work\chrome-profile\GPUPersistentCache\DawnGraphiteCache\23IMHJGI2WIIJ3PDLCHAHUJAGHTLTEBB", error: 0: Der Prozess kann nicht auf die Datei zugreifen, da sie von einem anderen Prozess verwendet wird. (0x20)
+[15012:8880:1206/193718.502:ERROR:content\browser\gpu\gpu_process_host.cc:1042] GPU process exited unexpectedly: exit_code=-1073741790
+[15012:8880:1206/193718.517:ERROR:content\browser\gpu\gpu_process_host.cc:1042] GPU process exited unexpectedly: exit_code=-1073741790
+[15012:21416:1206/193718.517:ERROR:components\viz\host\persistent_cache_sandboxed_file_factory.cc:153] Failed to open persistent cache files in directory "C:\Users\riedi\OneDrive\Desktop\parkinson-selbsthilfe-website\.pdf-work\chrome-profile\GPUPersistentCache\DawnGraphiteCache\23IMHJGI2WIIJ3PDLCHAHUJAGHTLTEBB", error: 0: Der Prozess kann nicht auf die Datei zugreifen, da sie von einem anderen Prozess verwendet wird. (0x20)
+[15012:8880:1206/193718.536:ERROR:content\browser\gpu\gpu_process_host.cc:1042] GPU process exited unexpectedly: exit_code=-1073741790
+[15012:8880:1206/193718.537:FATAL:content\browser\gpu\gpu_data_manager_impl_private.cc:385] GPU process isn't usable. Goodbye.

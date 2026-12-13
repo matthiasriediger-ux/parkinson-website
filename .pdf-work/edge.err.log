@@ -1,0 +1,21 @@
+[14804:5184:1206/193814.430:ERROR:components\os_crypt\async\browser\os_crypt_win.cc:63] Failed to encrypt: Das System kann die angegebene Datei nicht finden. (0x2)
+[14804:25824:1206/193814.470:ERROR:chrome\installer\util\google_update_settings_win.cc:546] Failed opening key Software\Microsoft\EdgeUpdate\ClientStateMedium\{56EB18F8-B008-4CBD-B6D2-8C97FE7E9062} to set usagestats; result: 5
+[14804:25824:1206/193814.470:ERROR:chrome\installer\util\google_update_settings_win.cc:589] Failed opening key Software\Microsoft\EdgeUpdate\ClientStateMedium\{56EB18F8-B008-4CBD-B6D2-8C97FE7E9062} to set urlstats; result: 5
+[14804:37696:1206/193814.564:ERROR:components\password_manager\core\browser\password_store\login_database_async_helper.cc:225] Encryption is not available.
+[14804:36508:1206/193819.871:ERROR:components\password_manager\core\browser\password_store\login_database_async_helper.cc:225] Encryption is not available.
+
+DevTools listening on ws://127.0.0.1:9223/devtools/browser/fed8b3bd-a782-403f-a733-928e5c9b0e83
+[14804:24284:1206/193819.994:ERROR:chrome\installer\util\google_update_settings_win.cc:546] Failed opening key Software\Microsoft\EdgeUpdate\ClientStateMedium\{56EB18F8-B008-4CBD-B6D2-8C97FE7E9062} to set usagestats; result: 5
+[14804:24284:1206/193819.994:ERROR:chrome\installer\util\google_update_settings_win.cc:589] Failed opening key Software\Microsoft\EdgeUpdate\ClientStateMedium\{56EB18F8-B008-4CBD-B6D2-8C97FE7E9062} to set urlstats; result: 5
+[14804:5184:1206/193819.994:ERROR:chrome\browser\ui\edge_window_tab_manager\api\wtm_interface_impl.cc:472] Failed to open registry key
+[14804:5184:1206/193819.994:ERROR:content\browser\gpu\gpu_process_host.cc:1097] GPU process exited unexpectedly: exit_code=-1073741790
+[14804:24284:1206/193819.994:ERROR:components\viz\host\persistent_cache_sandboxed_file_factory.cc:157] Failed to open persistent cache files in directory "C:\Users\riedi\OneDrive\Desktop\parkinson-selbsthilfe-website\.pdf-work\edge-profile\GPUPersistentCache\DawnGraphiteCache\IJJICRHIKXILGDQE2YZMDJ6ISY4OJJCG", error: 0: Der Prozess kann nicht auf die Datei zugreifen, da sie von einem anderen Prozess verwendet wird. (0x20)
+[14804:5184:1206/193820.075:ERROR:content\browser\gpu\gpu_process_host.cc:1097] GPU process exited unexpectedly: exit_code=-1073741790
+[14804:5184:1206/193820.102:ERROR:content\browser\gpu\gpu_process_host.cc:1097] GPU process exited unexpectedly: exit_code=-1073741790
+[14804:24284:1206/193820.102:ERROR:components\viz\host\persistent_cache_sandboxed_file_factory.cc:157] Failed to open persistent cache files in directory "C:\Users\riedi\OneDrive\Desktop\parkinson-selbsthilfe-website\.pdf-work\edge-profile\GPUPersistentCache\DawnGraphiteCache\IJJICRHIKXILGDQE2YZMDJ6ISY4OJJCG", error: 0: Der Prozess kann nicht auf die Datei zugreifen, da sie von einem anderen Prozess verwendet wird. (0x20)
+[14804:37288:1206/193820.108:ERROR:services\device\public\cpp\geolocation\system_geolocation_source_win.cc:124] Failed to create IAppCapability: Zugriff verweigert (0x80070005)
+[14804:5184:1206/193820.108:ERROR:content\browser\gpu\gpu_process_host.cc:1097] GPU process exited unexpectedly: exit_code=-1073741790
+[14804:5184:1206/193820.131:ERROR:content\browser\gpu\gpu_process_host.cc:1097] GPU process exited unexpectedly: exit_code=-1073741790
+[14804:24284:1206/193820.134:ERROR:components\viz\host\persistent_cache_sandboxed_file_factory.cc:157] Failed to open persistent cache files in directory "C:\Users\riedi\OneDrive\Desktop\parkinson-selbsthilfe-website\.pdf-work\edge-profile\GPUPersistentCache\DawnGraphiteCache\IJJICRHIKXILGDQE2YZMDJ6ISY4OJJCG", error: 0: Der Prozess kann nicht auf die Datei zugreifen, da sie von einem anderen Prozess verwendet wird. (0x20)
+[14804:5184:1206/193820.143:ERROR:content\browser\gpu\gpu_process_host.cc:1097] GPU process exited unexpectedly: exit_code=-1073741790
+[14804:5184:1206/193820.147:FATAL:content\browser\gpu\gpu_data_manager_impl_private.cc:404] GPU process isn't usable. Goodbye.

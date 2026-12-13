@@ -1,0 +1,102 @@
+[ 
+   {
+    "slug": "informationsschrift-parkinson",
+    "title": "Informationsschrift über die Parkinson Krankheit",
+    "date": "2026-12-06",
+    "description": "Ein kompakter Überblick zu Parkinson, Behandlung, Therapien und dem Alltag mit der Erkrankung.",
+    "image": "images/article-community.svg",
+    "content": [
+      {
+        "type": "heading",
+        "text": "Informationsschrift über die Parkinson Krankheit"
+      },
+      {
+        "type": "paragraph",
+        "text": "Unsere kompakte Informationsschrift unterstützt Menschen mit Parkinson und ihre Angehörigen mit verständlichem, praxisnahem Wissen. Sie erfahren, was hinter der Erkrankung steckt, welche Behandlungen und Therapien helfen können und wie Sie Ihren Alltag aktiv und selbstbestimmt gestalten. Klar strukturiert, auf das Wesentliche fokussiert und speziell für Betroffene zusammengestellt."
+      },
+      {
+        "type": "heading",
+        "text": "Kurzüberblick"
+      },
+      {
+        "type": "listWithImage",
+        "image": "images/infoschrift.png",
+        "imageAlt": "Titelbild der Informationsschrift über die Parkinson Krankheit",
+        "items": [
+          "Was Du wissen musst: Parkinson – Was ist das?",
+          "Was Du tun musst: Die ärztliche Behandlung",
+          "Was Du regelmäßig tun solltest: Aktivierende Therapien",
+          "Was Du unbedingt tun solltest: Beweg dich!",
+          "Was Du ausprobieren kannst: Komplementärmedizin",
+          "Worauf Du ein Anrecht hast: Pflege und Kuren",
+          "Worauf Du hoffen kannst: Gute Aussichten",
+          "Der Nutzen der Selbsthilfegruppen",
+          "Was Betroffene sagen"
+        ]
+      },
+      {
+        "type": "link",
+        "text": "Informationsschrift herunterladen",
+        "href": "https://drive.google.com/uc?export=download&id=1KjgOSqzRpHIZlH9mEE-FnaRCtYcysrKQ"
+      }
+    ]
+  },
+  {
+    "slug": "selbstbestimmt-versorgen",
+    "title": "Wenn es einmal ernst wird – selbstbestimmt versorgen",
+    "date": "2026-12-06",
+    "description": "Ein Ratgeber zu Patientenverfügung, Vollmachten und Palliativmedizin.",
+    "image": "images/article-support.svg",
+    "content": [
+      {
+        "type": "heading",
+        "text": "Wenn es einmal ernst wird – selbstbestimmt versorgen"
+      },
+      {
+        "type": "paragraph",
+        "text": "Parkinson trifft vor allem Erwachsene ab 60, doch die Auseinandersetzung mit Patientenverfügung, Vollmachten und Palliativmedizin kann jeden betreffen. Unser Ratgeber erklärt verständlich, wie man wichtige Entscheidungen für das Lebensende trifft, rechtzeitig Vorsorge trifft und würdevoll begleitet wird – zu Hause oder im Krankenhaus. Praktische Tipps, Anlaufstellen und rechtliche Hinweise helfen dabei, den eigenen Willen klar zu formulieren und umzusetzen."
+      },
+      {
+        "type": "link",
+        "text": "Ratgeber herunterladen",
+        "href": "https://drive.google.com/uc?export=download&id=1kFvCsQsiAIphEXiN0LV8CldzlOuhxESW"
+      }
+    ]
+  },
+  {
+    "slug": "empfohlene-links-und-bewegungstraining",
+    "title": "Empfohlene Parkinson-Links und Bewegungstraining",
+    "date": "2026-12-06",
+    "description": "Nützliche Anlaufstellen rund um Parkinson und ein Bewegungstraining mit Dr. Heiko Gassner.",
+    "image": "images/article-movement.svg",
+    "content": [
+      {
+        "type": "heading",
+        "text": "Wir empfehlen folgende Links"
+      },
+      {
+        "type": "linksAndVideo",
+        "links": [
+          {
+            "text": "Parkinson Journal",
+            "href": "https://parkinson-journal.de/"
+          },
+          {
+            "text": "Deutsche Parkinson Vereinigung",
+            "href": "https://www.parkinson-vereinigung.de/"
+          },                   
+          {
+            "text": "Ping Pong Parkinson (PPP Tischtennis)",
+            "href": "https://www.pingpongparkinson.de/"
+          },
+          {
+            "text": "Parkinson Selbsthilfegruppe Karlsfeld-Dachau",
+            "href": "https://parkinsontreff-karlsfeld.jimdofree.com/"
+          }
+        ],
+        "videoUrl": "https://www.youtube-nocookie.com/embed/vssQFHqSygg?rel=0",
+        "videoTitle": "Bewegungstraining für Parkinsonpatienten mit Dr. Heiko Gassner (Folge 1 von 8)"
+      }
+    ]
+  }
+]

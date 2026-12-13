@@ -1,0 +1,20 @@
+[21760:24976:1206/194045.228:ERROR:components\os_crypt\async\browser\os_crypt_win.cc:63] Failed to encrypt: Das System kann die angegebene Datei nicht finden. (0x2)
+[21760:7116:1206/194045.261:ERROR:chrome\installer\util\google_update_settings_win.cc:546] Failed opening key Software\Microsoft\EdgeUpdate\ClientStateMedium\{56EB18F8-B008-4CBD-B6D2-8C97FE7E9062} to set usagestats; result: 5
+[21760:7116:1206/194045.261:ERROR:chrome\installer\util\google_update_settings_win.cc:589] Failed opening key Software\Microsoft\EdgeUpdate\ClientStateMedium\{56EB18F8-B008-4CBD-B6D2-8C97FE7E9062} to set urlstats; result: 5
+[21760:34972:1206/194050.630:ERROR:components\password_manager\core\browser\password_store\login_database_async_helper.cc:225] Encryption is not available.
+[21760:12580:1206/194050.640:ERROR:components\password_manager\core\browser\password_store\login_database_async_helper.cc:225] Encryption is not available.
+
+DevTools listening on ws://127.0.0.1:9224/devtools/browser/e1a30a8d-fe0b-4cd0-88e4-bda94f36ade3
+[21760:7116:1206/194050.767:ERROR:chrome\installer\util\google_update_settings_win.cc:546] Failed opening key Software\Microsoft\EdgeUpdate\ClientStateMedium\{56EB18F8-B008-4CBD-B6D2-8C97FE7E9062} to set usagestats; result: 5
+[21760:7116:1206/194050.767:ERROR:chrome\installer\util\google_update_settings_win.cc:589] Failed opening key Software\Microsoft\EdgeUpdate\ClientStateMedium\{56EB18F8-B008-4CBD-B6D2-8C97FE7E9062} to set urlstats; result: 5
+[21760:24976:1206/194050.767:ERROR:chrome\browser\ui\edge_window_tab_manager\api\wtm_interface_impl.cc:472] Failed to open registry key
+[21760:23324:1206/194050.890:ERROR:services\device\public\cpp\geolocation\system_geolocation_source_win.cc:124] Failed to create IAppCapability: Zugriff verweigert (0x80070005)
+[21760:23324:1206/194050.905:ERROR:chrome\elevation_service\edge_elevation_service_browser_helper.cc:81] LaunchUpdateCmdElevatedAndWait:  hr = 80070002 with exit code: 32
+[21760:37636:1206/194051.528:ERROR:chrome\browser\edge_aadc\user_age_utils_win.cc:163] couldn't get user2.
+[21760:37636:1206/194051.528:ERROR:chrome\browser\edge_aadc\user_age_utils_win.cc:310] couldn't get windows user age group.
+[21760:37636:1206/194051.530:ERROR:chrome\browser\edge_aadc\user_age_utils_win.cc:156] callback wasn't called.
+[21760:24976:1206/194121.313:ERROR:chrome\browser\component_updater\edge_optimization_guide_models_manifest_installer.cc:263] Edge LLM: catalog update failed: 5
+[21760:24976:1206/194121.318:ERROR:chrome\browser\component_updater\edge_language_detection_model_installer.cc:97] Edge Language Detection Model: On-demand update failed with error: 5
+[21760:19532:1206/194145.272:ERROR:components\microsoft\hijacking_prevention\edge_hijacking_prevention_utils_win.cc:277] Failed to get user path: 8
+[1206/194345.266:ERROR:sandbox\win\src\app_container_base.cc:59] AppContainerRegisterSid failed for AppContainer profile cr.sb.odmF5200EAFD3AD904629CBB0F87A78A3C7211081FE with HRESULT 0x80070002 (Das System kann die angegebene Datei nicht finden. (0x2))
+[21760:24976:1206/194345.266:ERROR:services\on_device_model\public\cpp\service_client.cc:37] Unexpected on_device_model service disconnect; reason: 0, description: 
