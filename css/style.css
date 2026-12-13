@@ -623,6 +623,7 @@ a {
 }
 .article-body {
   font-size: 1.05rem;
+  padding-top: 56px;
 }
 .article-body h2 {
   font-size: 1.65rem;
@@ -647,7 +648,7 @@ a {
   padding-bottom: 35px;
 }
 .brand-footer {
-  color: white;
+  color: #c1d9d0;
 }
 .brand-footer small {
   color: #c1d9d0;
