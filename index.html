@@ -25,23 +25,7 @@
   <script src="js/home.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Zum Inhalt springen</a>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="index.html" aria-label="Parkinson Selbsthilfegruppe – Startseite">
-        <img src="images/logo_parkinson-teal-lime.png" alt="" width="54" height="54">
-        <span>Parkinson Selbsthilfegruppe<small>Moosburg-Freising</small></span>
-      </a>
-      <button class="menu-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Menü öffnen"><span></span><span></span><span></span></button>
-      <nav class="primary-nav" id="primary-nav" aria-label="Hauptnavigation">
-        <a class="active" href="index.html">Startseite</a>
-        <a href="informationen.html">Informationen</a>
-        <a href="downloads.html">Downloads</a>
-        <a href="termine.html">Termine</a>
-        <a href="kontakt.html">Kontakt</a>
-      </nav>
-    </div>
-  </header>
+  <div data-site-header></div>
 
   <main id="main">
     <section class="hero">
@@ -53,6 +37,7 @@
         <div class="hero-actions">
           <a class="button button-light" href="informationen.html">Mehr erfahren <span aria-hidden="true">→</span></a>
           <a class="text-link text-link-light" href="kontakt.html">Kontakt aufnehmen</a>
+          <a class="text-link text-link-light" href="#niemand-muss-allein-gehen">Wer wir sind</a>
         </div>
       </div>
       <div class="hero-leaf" aria-hidden="true"></div>
@@ -74,7 +59,7 @@
 
     <section class="meeting-band">
       <div class="container meeting-inner">
-        <div class="meeting-intro"><p class="eyebrow eyebrow-light">Persönlich. Offen. Miteinander.</p><h2>Niemand muss<br>den Weg allein gehen.</h2><p>Ob selbst betroffen, Angehöriger oder einfach interessiert: Bei uns sind Sie willkommen.</p></div>
+        <div class="meeting-intro"><p class="eyebrow eyebrow-light">Persönlich. Offen. Miteinander.</p><h2 id="niemand-muss-allein-gehen">Niemand muss<br>den Weg allein gehen.</h2><p>Ob selbst betroffen, Angehöriger oder einfach interessiert: Bei uns sind Sie willkommen.</p></div>
         <div class="meeting-copy"><h3>Wer wir sind</h3><p>Wir sind eine Gruppe von Menschen, die sich im Februar 2025 zusammengeschlossen hat und direkt oder indirekt von der Parkinson-Erkrankung betroffen sind. Unsere Gruppe besteht aus Betroffenen, Angehörigen und Interessierten, die sich gegenseitig unterstützen und austauschen. Wir wissen, dass der Alltag mit Parkinson viele Herausforderungen mit sich bringt – aber wir wissen auch, wie wichtig es ist, nicht allein damit zu sein. Unser Ziel ist es, gemeinsam stark zu bleiben und ein Stück Lebensqualität zurückzugewinnen.</p><h3>Was wir wollen</h3><p>Wir glauben, dass der soziale Aspekt für Parkinsonpatienten sehr wichtig ist und wollen deshalb den gegenseitigen Gedankenaustausch fördern. Darüber hinaus wollen wir über die neuesten Entwicklungen und Forschungsprojekte berichten. Sehr wichtig ist uns auch die Wissensvermittlung, weshalb wir jedes Treffen mit einem Kurzvortrag über aktuelle Themen beginnen.</p></div>
         <a class="button button-outline-light" href="kontakt.html">Lernen Sie uns kennen <span aria-hidden="true">→</span></a>
         <div class="band-leaf" aria-hidden="true">✳</div>
@@ -92,13 +77,6 @@
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-main">
-      <a class="brand brand-footer" href="index.html"><span>Parkinson Selbsthilfegruppe<small> Moosburg-Freising</small></span></a>
-      <p>Gemeinsam. Stark. Lebensfroh.</p>
-      <nav aria-label="Footernavigation"><a href="kontakt.html">Kontakt</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
-    </div>
-    <div class="container footer-bottom"><span>© <span data-year></span> Parkinson Selbsthilfegruppe Moosburg-Freising</span><span>Ein Ort für Austausch und Unterstützung.</span></div>
-  </footer>
+  <div data-site-footer></div>
 </body>
 </html>
