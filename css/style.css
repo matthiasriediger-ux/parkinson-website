@@ -393,15 +393,6 @@ a {
   color: rgba(255, 255, 255, 0.78);
   max-width: 430px;
 }
-.band-leaf {
-  position: absolute;
-  right: 9%;
-  top: -90px;
-  font-size: 390px;
-  color: rgba(255, 255, 255, 0.055);
-  transform: rotate(-25deg);
-  line-height: 1;
-}
 .event-list {
   display: grid;
   gap: 12px;
@@ -931,10 +922,6 @@ a {
     grid-template-columns: 1fr;
     gap: 18px;
   }
-}
-
-.band-leaf {
-  pointer-events: none;
 }
 
 .meeting-band .meeting-inner {
