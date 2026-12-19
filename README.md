@@ -20,6 +20,10 @@ Die Erweiterung **Live Server** installieren, `index.html` öffnen und **Open wi
 
 ## Inhalte pflegen
 
+### Gemeinsamer Kopf- und Fußbereich
+
+Navigation und Seitenfuß werden zentral in `partials/header.html` und `partials/footer.html` gepflegt. `js/main.js` fügt beide Dateien auf jeder Seite ein und markiert automatisch den aktuellen Navigationspunkt. Änderungen an diesen Dateien erscheinen damit überall.
+
 ### Beiträge
 Datei: `data/articles.json`
 

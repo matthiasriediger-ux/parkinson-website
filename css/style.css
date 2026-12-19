@@ -760,6 +760,10 @@ a {
   .container {
     width: min(100% - 34px, 1160px);
   }
+  .hero-actions .button {
+    flex-basis: 100%;
+    width: fit-content;
+  }
   h1 {
     font-size: 2.65rem;
   }
