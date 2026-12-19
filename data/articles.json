@@ -1,10 +1,10 @@
-[ 
-   {
+[
+  {
     "slug": "informationsschrift-parkinson",
     "title": "Informationsschrift über die Parkinson Krankheit",
     "date": "2026-12-06",
     "description": "Ein kompakter Überblick zu Parkinson, Behandlung, Therapien und dem Alltag mit der Erkrankung.",
-    "image": "images/article-community.svg",
+    "image": "images/infoschrift.png",
     "content": [
       {
         "type": "heading",
@@ -46,7 +46,7 @@
     "title": "Wenn es einmal ernst wird – selbstbestimmt versorgen",
     "date": "2026-12-06",
     "description": "Ein Ratgeber zu Patientenverfügung, Vollmachten und Palliativmedizin.",
-    "image": "images/article-support.svg",
+    "image": "images/selbstbestimmt-versorgen.png",
     "content": [
       {
         "type": "heading",
@@ -84,7 +84,7 @@
           {
             "text": "Deutsche Parkinson Vereinigung",
             "href": "https://www.parkinson-vereinigung.de/"
-          },                   
+          },
           {
             "text": "Ping Pong Parkinson (PPP Tischtennis)",
             "href": "https://www.pingpongparkinson.de/"

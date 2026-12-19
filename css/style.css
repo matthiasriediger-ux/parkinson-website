@@ -325,7 +325,8 @@ a {
   box-shadow: var(--shadow);
 }
 .article-art {
-  height: 175px;
+  height: auto;
+  aspect-ratio: 862 / 420;
   background: var(--mint);
   display: flex;
   align-items: center;
@@ -361,7 +362,8 @@ a {
   grid-template-columns: repeat(2, 1fr);
 }
 .article-grid-wide .article-art {
-  height: 210px;
+  height: auto;
+  aspect-ratio: 862 / 420;
 }
 .meeting-band {
   background: var(--teal-dark);
@@ -779,7 +781,7 @@ a {
   }
   .article-art,
   .article-grid-wide .article-art {
-    height: 190px;
+    height: auto;
   }
   .section-heading {
     align-items: flex-start;
